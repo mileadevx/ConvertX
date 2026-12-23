@@ -7,7 +7,7 @@ permissions:
   pull-requests: write
 jobs:
   label:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: bcoe/conventional-release-labels@v1
         with:
