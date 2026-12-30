@@ -33,7 +33,7 @@ jobs:
       attestations: write
       id-token: write
 
-    runs-on: ${{ matrix.platform == 'linux/amd64' && (vars.CI_LINUX_RUNNER || 'ubuntu-24.04') || matrix.platform == 'linux/arm64' && (vars.CI_LINUX_RUNNER && 'blacksmith-4vcpu-ubuntu-2404-arm' || 'ubuntu-24.04-arm') }}
+    runs-on: ${{ matrix.platform == 'linux/amd64' && (vars.CI_LINUX_RUNNER || 'ubuntu-24.04') || matrix.platform == 'linux/arm64' && (vars.CI_LINUX_RUNNER_ARM || 'ubuntu-24.04-arm') }}
 
     name: Build Docker image for ${{ matrix.platform }}
 
