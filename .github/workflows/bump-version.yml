@@ -10,7 +10,7 @@ on:
 jobs:
   bump-version:
     name: Bump Version
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v6

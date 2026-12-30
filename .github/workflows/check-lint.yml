@@ -16,7 +16,7 @@ concurrency:
 jobs:
   lint:
     name: Run linting checks
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
